@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Asesores Académicos · Propedéuticos EXANI-I, EXANI-II y regularización en Mérida</title>
-<meta name="description" content="Cursos propedéuticos para EXANI-I y EXANI-II y asesorías de regularización en Mérida. Maestras con experiencia, atención personalizada y salones climatizados. 5.0 en Google.">
+<title>Asesores Académicos · Curso propedéutico EXANI-I y asesorías escolares en Mérida</title>
+<meta name="description" content="Curso propedéutico EXANI-I con más de 120 horas de clase y material impreso gratuito, y asesorías de preescolar a preparatoria en Mérida. Grupos reducidos y aulas climatizadas. 5.0 en Google.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Schibsted+Grotesk:wght@400;500;600;700;800&family=Kalam:wght@400;700&display=swap" rel="stylesheet">
 <style>
@@ -197,6 +197,70 @@ footer small{display:block;margin-top:24px;opacity:.6;font-size:13px}
 .pencil{position:fixed;width:28px;height:28px;pointer-events:none;z-index:400;transform:translate(-3px,-25px);transition:opacity .2s;opacity:0}
 @media (hover:hover){body.pen .pencil{opacity:1}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.hero h1 .w{opacity:1;transform:none}.reveal{opacity:1;transform:none}.hl{background-size:100% 52%}}
+/* LOGO REAL */
+.brand img{height:44px;width:auto}
+/* BIENVENIDA */
+.bw{display:grid;grid-template-columns:1.2fr .8fr;gap:5vw;align-items:center}
+.carta{background:#fff;border:1.5px solid #cfd6cf;padding:32px 30px 30px 60px;position:relative;box-shadow:0 14px 30px rgba(20,33,61,.08);background-image:repeating-linear-gradient(#fff 0 31px,#dfe7f3 31px 32px);margin-top:30px;transform:rotate(-.6deg)}
+.carta::before{content:"";position:absolute;left:40px;top:0;bottom:0;width:1.5px;background:rgba(215,68,62,.45)}
+.carta p{font-size:16.5px;line-height:32px;margin-bottom:32px}
+.carta .hi{font:700 22px/32px 'Kalam';color:var(--sage2);margin-bottom:0}
+.carta .firma{font:400 21px/32px 'Kalam';color:var(--red);text-align:right;margin:0}
+.owl{position:relative;text-align:center;padding-top:40px}
+.owl img{width:min(270px,70%);margin:auto;animation:flo 5s ease-in-out infinite;filter:drop-shadow(12px 14px 0 rgba(20,33,61,.1))}
+@keyframes flo{50%{transform:translateY(-14px) rotate(1.5deg)}}
+.bubble{position:absolute;top:0;left:2%;background:#fff;border:2px solid var(--ink);border-radius:16px;padding:10px 16px;font:700 20px 'Kalam';transform:rotate(-5deg);box-shadow:4px 4px 0 var(--hl);z-index:2}
+.bubble::after{content:"";position:absolute;right:30px;bottom:-11px;width:18px;height:18px;background:#fff;border-right:2px solid var(--ink);border-bottom:2px solid var(--ink);transform:rotate(45deg)}
+.ident{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:80px}
+.ident>div{background:#fff;border:2px solid var(--ink);border-radius:16px;padding:26px;box-shadow:8px 8px 0 var(--sage)}
+.lab{font:700 12.5px 'Schibsted Grotesk';letter-spacing:.14em;text-transform:uppercase;color:var(--red)}
+.ident h3{font:400 26px/1.15 'Young Serif';margin:6px 0 10px}
+.ident p{font-size:15.5px;color:#3a4560}
+.prof{margin-top:28px;background:var(--ink);color:#fff;border-radius:16px;padding:32px 36px;display:grid;grid-template-columns:.8fr 1.2fr;gap:34px;align-items:center;background-image:linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px);background-size:28px 28px}
+.prof .lab{color:var(--hl)}
+.prof h3{font:400 clamp(28px,3vw,40px)/1.1 'Young Serif';margin-top:6px}
+.prof p{color:#d5dbe8;font-size:16.5px}
+.vals{margin-top:80px}
+.vals h3{font:400 clamp(30px,3.4vw,44px)/1.1 'Young Serif'}
+.vals>p{color:#3a4560;max-width:680px;margin-top:10px}
+.vg{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:26px}
+.vg div{border:1.8px solid var(--ink);border-radius:12px;padding:18px 18px 18px 66px;position:relative;background:#fff;transition:.25s}
+.vg div:hover{background:var(--hl);transform:rotate(-1.2deg)}
+.vg i{position:absolute;left:16px;top:17px;width:36px;height:36px;border-radius:50%;border:1.8px solid var(--ink);display:grid;place-items:center;font:700 18px 'Kalam';font-style:normal;background:var(--paper)}
+.vg b{display:block;font:400 20px 'Young Serif'}
+.vg small{font-size:14px;color:#56607a}
+/* PROGRAMAS: info nueva */
+.panel .intro{color:#3a4560;margin:-4px 0 10px}
+.panel .sub{font:700 12.5px 'Schibsted Grotesk';letter-spacing:.14em;text-transform:uppercase;color:var(--sage);margin:0 0 12px}
+.panel .sub~.sub{margin-top:24px}
+.areas.one b{font-size:18px}
+.tagl{display:flex;flex-wrap:wrap;gap:8px}
+.tagl span{border:1.8px solid var(--ink);border-radius:99px;padding:6px 13px;font-weight:600;font-size:14.5px;background:var(--paper);transition:.2s}
+.tagl span:hover{background:var(--hl)}
+.enf{grid-column:1/-1}
+.enf>div{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.enf article{border:2px solid var(--ink);border-radius:14px;padding:20px;background:var(--paper);position:relative}
+.enf article em{position:absolute;right:16px;top:8px;font:700 34px 'Kalam';color:var(--red);font-style:normal;opacity:.85}
+.enf h4{font:400 21px 'Young Serif';margin-bottom:8px;padding-right:30px}
+.enf p{font-size:14.5px;color:#3a4560;margin-bottom:8px}
+.enf p:last-child{margin:0}
+.info3{grid-column:1/-1;display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px}
+.info3>div{border:2px solid var(--ink);border-radius:14px;padding:20px 22px;background:#fff;box-shadow:5px 5px 0 var(--hl)}
+.info3 h4{font:400 22px 'Young Serif';margin-bottom:8px}
+.hrow{padding:8px 0;border-bottom:1px dashed #cfd6cf}
+.hrow:last-child{border:0}
+.hrow small{display:block;font:700 12px 'Schibsted Grotesk';letter-spacing:.12em;text-transform:uppercase;color:var(--sage)}
+.hrow span{font-weight:600}
+.price{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:10px 0;border-bottom:1px dashed #cfd6cf}
+.price:last-of-type{border:0}
+.price b{font:400 26px 'Young Serif';white-space:nowrap}
+.price span{font-weight:700}
+.price span small{display:block;font-weight:400;color:#56607a;font-size:13.5px}
+.price.best b{background:linear-gradient(transparent 45%,var(--hl) 45%);padding:0 4px}
+.price.best span::after{content:"el más económico";display:block;font:400 15px 'Kalam';color:var(--red)}
+.info3 .nota{font:400 16px 'Kalam';color:var(--sage2);margin-top:6px}
+@media(max-width:900px){.bw,.ident,.prof{grid-template-columns:1fr}.vg,.enf>div{grid-template-columns:1fr 1fr}.owl{padding-top:56px}}
+@media(max-width:600px){.vg,.enf>div{grid-template-columns:1fr}.carta{padding:24px 16px 22px 42px;transform:none}.carta::before{left:28px}.carta p{font-size:15.5px}.prof{padding:26px 22px}.ident{margin-top:60px}.brand img{height:36px}}
 html,body{overflow-x:hidden}
 .panel>div,.areas>div{min-width:0}
 .tape{margin:10px 0}
@@ -216,11 +280,12 @@ html,body{overflow-x:hidden}
 
 <nav id="nav">
   <a class="brand" href="#">
-    <svg viewBox="0 0 60 50" fill="none"><path d="M4 46L20 8l16 38" stroke="#4E7F7C" stroke-width="5" stroke-linejoin="round"/><path d="M22 46L36 12l14 34" stroke="#14213D" stroke-width="5" stroke-linejoin="round"/><path d="M10 34c12-6 26-8 40-4" stroke="#4E7F7C" stroke-width="2.6" stroke-linecap="round"/><path d="M44 4c6 6 10 14 9 24" stroke="#4E7F7C" stroke-width="2.6" stroke-linecap="round"/></svg>
+    <img src="img/logo-aa.png" alt="Logo de Asesores Académicos">
     <span><b>ASESORES ACADÉMICOS</b><small>Te preparamos para el futuro</small></span>
   </a>
   <div class="links">
-    <a class="l" href="#programas">Programas</a>
+    <a class="l" href="#nosotros">Nosotros</a>
+    <a class="l" href="#programas">Cursos y costos</a>
     <a class="l" href="#prueba">Mini examen</a>
     <a class="l" href="#instalaciones">Instalaciones</a>
     <a class="btn alt" href="#informes">Pedir informes</a>
@@ -230,13 +295,14 @@ html,body{overflow-x:hidden}
 <header class="hero">
   <div class="margin"></div>
   <div>
-    <span class="kicker"><i></i>Inscripciones abiertas · EXANI-I y EXANI-II</span>
+    <span class="kicker"><i></i>Inscripciones abiertas · EXANI-I y asesorías</span>
     <h1 id="h1"></h1>
-    <p class="sub">Cursos propedéuticos para el examen de admisión y asesorías de regularización en Mérida. Maestras con experiencia, <span class="hl in">atención personalizada</span> y salones climatizados para que su hijo llegue seguro a su examen.</p>
+    <p class="sub">Curso propedéutico EXANI-I y asesorías de preescolar a preparatoria en Mérida. Maestros altamente capacitados, <span class="hl in">grupos reducidos</span> y aulas climatizadas para que su hijo llegue seguro a su examen.</p>
     <div class="cta"><a class="btn" href="#informes">Quiero informes →</a><a class="btn alt" href="#prueba">Hacer mini examen</a></div>
     <div class="trust">
       <div><b>5.0 ★</b>en Google</div>
-      <div><b>10/10</b>opiniones con 5 estrellas</div>
+      <div><b>+120 h</b>de clase en el curso EXANI-I</div>
+      <div><b>Gratis</b>material impreso</div>
       <div><b>Arboledas</b>Jesús Carranza, Mérida</div>
     </div>
   </div>
@@ -250,10 +316,54 @@ html,body{overflow-x:hidden}
 
 <div class="tape"><div id="tape"></div></div>
 
-<section id="programas">
+<section id="nosotros">
+  <div class="bw">
+    <div>
+      <span class="eyebrow reveal">bienvenidos ✎</span>
+      <h2 class="reveal">La más cordial <span class="hl">bienvenida</span> a este nuevo ciclo escolar</h2>
+      <div class="carta reveal">
+        <p class="hi">Apreciados estudiantes:</p>
+        <p>Les agradecemos su preferencia y les felicitamos por comprometerse con una preparación previa y oportuna para alcanzar sus objetivos. Somos una institución comprometida con su desarrollo cognitivo y psicológico, y les damos las herramientas para desempeñarse con éxito en sus exámenes.</p>
+        <p>Aquí construirán una amplia base de conocimientos que les permitirá presentar excelentes exámenes, mejorar sus calificaciones y, sobre todo, descubrir y desarrollar su propio potencial.</p>
+        <p class="firma">— Asesores Académicos</p>
+      </div>
+    </div>
+    <div class="owl reveal">
+      <span class="bubble">¡Te preparamos para el futuro!</span>
+      <img src="img/buho.webp" alt="Búho con birrete y libros, mascota de Asesores Académicos" width="560" height="900" loading="lazy">
+    </div>
+  </div>
+
+  <div class="ident">
+    <div class="reveal"><span class="lab">Identidad</span><h3>Quiénes somos</h3><p>Una institución comprometida con la excelencia educativa, dedicada a fortalecer conocimientos, desarrollar habilidades y potenciar las capacidades de cada estudiante, con una enseñanza personalizada, innovadora y de calidad. Creemos que cada alumno tiene el potencial para construir un futuro exitoso.</p></div>
+    <div class="reveal"><span class="lab">Misión</span><h3>Lo que hacemos</h3><p>Brindar asesoría, reforzamiento, regularización y preparación académica de alta calidad, con estrategias innovadoras y personalizadas que fortalezcan los conocimientos y habilidades de nuestros estudiantes, para que superen sus retos escolares y alcancen sus metas.</p></div>
+    <div class="reveal"><span class="lab">Visión</span><h3>A dónde vamos</h3><p>Continuar siendo una institución reconocida por su excelencia académica, calidad docente e innovación en la enseñanza, y seguir siendo un referente en la formación de estudiantes capaces, seguros y comprometidos con su futuro.</p></div>
+  </div>
+
+  <div class="prof reveal">
+    <div><span class="lab">nuestros maestros</span><h3>Más que enseñar, inspiran y motivan</h3></div>
+    <p>Nuestros docentes se distinguen por su amplia preparación académica, experiencia y pasión por la enseñanza. Son profesionales comprometidos, pacientes y responsables, que explican de manera clara, dinámica y efectiva, identifican las necesidades de cada alumno y adaptan sus estrategias para lograr un aprendizaje significativo.</p>
+  </div>
+
+  <div class="vals">
+    <span class="eyebrow reveal">lo que nos mueve</span>
+    <h3 class="reveal">Nuestros valores</h3>
+    <p class="reveal">Enfoque y efectividad en nuestros procesos educativos, y compromiso con nuestros estudiantes y con la sociedad.</p>
+    <div class="vg">
+      <div class="reveal"><i>1</i><b>Excelencia</b><small>Compromiso con una educación de calidad.</small></div>
+      <div class="reveal"><i>2</i><b>Responsabilidad</b><small>Dedicación al aprendizaje de cada estudiante.</small></div>
+      <div class="reveal"><i>3</i><b>Compromiso</b><small>Trabajar por el cumplimiento de las metas académicas.</small></div>
+      <div class="reveal"><i>4</i><b>Innovación</b><small>Estrategias de enseñanza efectivas y actuales.</small></div>
+      <div class="reveal"><i>5</i><b>Confianza</b><small>Relaciones sólidas con alumnos y padres de familia.</small></div>
+      <div class="reveal"><i>6</i><b>Respeto</b><small>Reconocer las capacidades y necesidades de cada uno.</small></div>
+    </div>
+  </div>
+</section>
+
+<section id="programas" style="background:var(--soft)">
   <span class="eyebrow reveal">nuestros cursos ✎</span>
   <h2 class="reveal">Un programa para <span class="hl">cada etapa</span> de su hijo</h2>
-  <p class="lead reveal">Desde reforzar una materia difícil hasta el examen de admisión a la prepa o a la universidad.</p>
+  <p class="lead reveal">Toda la información de nuestros cursos: qué incluyen, horarios, fechas y costos.</p>
   <div class="tabs" id="tabs"></div>
   <div class="panel" id="panel"></div>
 </section>
@@ -276,9 +386,9 @@ html,body{overflow-x:hidden}
     <svg class="line" preserveAspectRatio="none" viewBox="0 0 1000 30"><path d="M30 15 C 200 -5, 300 35, 500 15 S 800 -5, 970 15"/></svg>
     <div class="step reveal"><div class="c">1</div><h4>Diagnóstico</h4><p>Vemos qué domina su hijo y en qué temas necesita más apoyo.</p></div>
     <div class="step reveal"><div class="c">2</div><h4>Plan a su medida</h4><p>Armamos un plan según su nivel y la fecha de su examen.</p></div>
-    <div class="step reveal"><div class="c">3</div><h4>Clases</h4><p>Grupos pequeños con maestras que explican paso a paso.</p></div>
-    <div class="step reveal"><div class="c">4</div><h4>Simulacros</h4><p>Exámenes de práctica con tiempo real, como el día del EXANI.</p></div>
-    <div class="step reveal"><div class="c">5</div><h4>¡Examen!</h4><p>Llega con técnica, confianza y sin nervios.</p></div>
+    <div class="step reveal"><div class="c">3</div><h4>Clases</h4><p>Grupos reducidos y presenciales, con maestros que explican paso a paso.</p></div>
+    <div class="step reveal"><div class="c">4</div><h4>Simuladores</h4><p>Evaluaciones continuas y exámenes simuladores con retroalimentación.</p></div>
+    <div class="step reveal"><div class="c">5</div><h4>¡Examen!</h4><p>Con el taller de manejo del estrés, llega seguro y sin nervios.</p></div>
   </div>
 </section>
 
@@ -294,9 +404,9 @@ html,body{overflow-x:hidden}
       <span class="eyebrow reveal">nuestras instalaciones</span>
       <h2 class="reveal" style="font-size:clamp(34px,4vw,54px)">Un lugar <span class="hl">cómodo</span> para concentrarse</h2>
       <div class="feat" style="margin-top:26px">
-        <div class="reveal"><svg viewBox="0 0 34 34" fill="none" stroke="#4E7F7C" stroke-width="2.4"><rect x="4" y="8" width="26" height="12" rx="3"/><path d="M9 25c0 3 2 3 2 5M17 25c0 3 2 3 2 5M25 25c0 3 2 3 2 5"/></svg><span><b>Salones climatizados</b><small>Espaciosos y frescos, aun en pleno calor de Mérida.</small></span></div>
-        <div class="reveal"><svg viewBox="0 0 34 34" fill="none" stroke="#4E7F7C" stroke-width="2.4"><circle cx="12" cy="11" r="5"/><circle cx="24" cy="13" r="4"/><path d="M3 29c1-6 5-9 9-9s8 3 9 9M20 29c1-4 3-7 6-7 3 0 5 3 5 7"/></svg><span><b>Atención personalizada</b><small>Las maestras conocen a cada alumno y su avance.</small></span></div>
-        <div class="reveal"><svg viewBox="0 0 34 34" fill="none" stroke="#4E7F7C" stroke-width="2.4"><path d="M17 31s10-9 10-17a10 10 0 00-20 0c0 8 10 17 10 17z"/><circle cx="17" cy="14" r="3.5"/></svg><span><b>Fácil de llegar</b><small>Calle 39 por 36 y 36-A, Arboledas, Jesús Carranza.</small></span></div>
+        <div class="reveal"><svg viewBox="0 0 34 34" fill="none" stroke="#4E7F7C" stroke-width="2.4"><rect x="4" y="8" width="26" height="12" rx="3"/><path d="M9 25c0 3 2 3 2 5M17 25c0 3 2 3 2 5M25 25c0 3 2 3 2 5"/></svg><span><b>Aulas climatizadas y nuevas</b><small>Instalaciones completamente nuevas y frescas, aun en pleno calor de Mérida.</small></span></div>
+        <div class="reveal"><svg viewBox="0 0 34 34" fill="none" stroke="#4E7F7C" stroke-width="2.4"><circle cx="12" cy="11" r="5"/><circle cx="24" cy="13" r="4"/><path d="M3 29c1-6 5-9 9-9s8 3 9 9M20 29c1-4 3-7 6-7 3 0 5 3 5 7"/></svg><span><b>Grupos reducidos</b><small>Atención directa y dudas resueltas al momento.</small></span></div>
+        <div class="reveal"><svg viewBox="0 0 34 34" fill="none" stroke="#4E7F7C" stroke-width="2.4"><path d="M17 31s10-9 10-17a10 10 0 00-20 0c0 8 10 17 10 17z"/><circle cx="17" cy="14" r="3.5"/></svg><span><b>Fácil acceso</b><small>Excelente ubicación por donde pasa el IE-TRAM: Calle 39 #422 x 36-A y 36, Frac. Arboledas, Jesús Carranza.</small></span></div>
       </div>
     </div>
   </div>
@@ -320,11 +430,12 @@ html,body{overflow-x:hidden}
     <div>
       <span class="eyebrow reveal">aparte su lugar</span>
       <h2 class="reveal">Pida informes <span class="hl">por WhatsApp</span></h2>
-      <p class="lead reveal">Llene estos datos y nos llega su mensaje ya escrito. Le respondemos con horarios, precios y fecha de inicio.</p>
+      <p class="lead reveal">Llene estos datos y nos llega su mensaje ya escrito. Le respondemos a la brevedad.</p>
       <div class="contact reveal" style="margin-top:26px">
         <div><small>WhatsApp</small><span><a href="https://wa.me/529996396987" target="_blank" rel="noopener">999 639 6987</a></span></div>
-        <div><small>Dirección</small><span>C. 39 por 36 y 36-A, Arboledas, Jesús Carranza, Mérida</span></div>
-        <div><small>Horario</small><span>Abierto hasta las 7 p.m.</span></div>
+        <div><small>Correo</small><span><a href="mailto:asesores.academicos.yuc@gmail.com">asesores.academicos.yuc@gmail.com</a></span></div>
+        <div><small>Dirección</small><span>Calle 39 #422 x 36-A y 36, Frac. Arboledas, Jesús Carranza, C.P. 97108, Mérida</span></div>
+        <div><small>Horario de clases</small><span>Lunes a viernes 4:00 a 7:00 p.m. · Sábados 8:00 a.m. a 2:00 p.m.</span></div>
       </div>
       <div class="map reveal"><iframe loading="lazy" title="Mapa" src="https://www.google.com/maps?q=Asesores+Acad%C3%A9micos+Proped%C3%A9uticos,+C.+39+Arboledas,+Jes%C3%BAs+Carranza,+M%C3%A9rida&output=embed"></iframe></div>
     </div>
@@ -334,11 +445,11 @@ html,body{overflow-x:hidden}
       <label>Nombre del alumno</label>
       <input id="fNom" placeholder="Escriba aquí…" autocomplete="off">
       <label>Le interesa</label>
-      <div class="chips" data-k="prog"><button class="on">EXANI-I (prepa)</button><button>EXANI-II (universidad)</button><button>Regularización</button></div>
+      <div class="chips" data-k="prog"><button class="on">Curso EXANI-I</button><button>Asesorías</button><button>EXANI-II</button></div>
       <label>Nivel actual</label>
-      <div class="chips" data-k="nivel"><button>Primaria</button><button class="on">Secundaria</button><button>Preparatoria</button></div>
+      <div class="chips" data-k="nivel"><button>Preescolar</button><button>Primaria</button><button class="on">Secundaria</button><button>Preparatoria</button></div>
       <label>Turno preferido</label>
-      <div class="chips" data-k="turno"><button>Mañana</button><button class="on">Tarde</button><button>Sábados</button></div>
+      <div class="chips" data-k="turno"><button class="on">Entre semana (tarde)</button><button>Sábados (mañana)</button></div>
       <div class="msg" id="msg"></div>
       <a class="btn" id="send" target="_blank" rel="noopener" href="#">Enviar por WhatsApp →</a>
     </div>
@@ -347,7 +458,7 @@ html,body{overflow-x:hidden}
 
 <footer>
   <div class="s">Te preparamos para el <em>futuro</em>.</div>
-  <small>© 2026 Asesores Académicos Propedéuticos y Asesorías Escolares · Mérida, Yucatán</small>
+  <small>Calle 39 #422 x 36-A y 36, Frac. Arboledas, Jesús Carranza, C.P. 97108 · Tel. 999 639 6987 · asesores.academicos.yuc@gmail.com<br>© 2026 Asesores Académicos Propedéuticos y Asesorías Escolares · Mérida, Yucatán</small>
 </footer>
 
 <a class="wa" href="https://wa.me/529996396987" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5 2.5 1 3 .8 3.6.8.6-.1 1.8-.7 2-1.5.3-.7.3-1.3.2-1.5-.1-.1-.3-.2-.6-.3zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4C2.7 15.6 2.2 13.8 2.2 12 2.2 6.6 6.6 2.2 12 2.2S21.8 6.6 21.8 12 17.4 21.8 12 21.8zM12 0C5.4 0 0 5.4 0 12c0 2.1.6 4.2 1.6 6L0 24l6.2-1.6c1.8 1 3.8 1.5 5.8 1.5 6.6 0 12-5.4 12-12S18.6 0 12 0z"/></svg></a>
@@ -366,18 +477,43 @@ function type(){if(k<=name.length){nm.textContent=name.slice(0,k++);setTimeout(t
 function fill(i){if(i>=ans.length){document.getElementById('grade').classList.add('on');return}const b=rows.querySelector(`[data-r="${i}"][data-c="${ans[i]}"]`);b.classList.add('f');setTimeout(()=>fill(i+1),RM?0:380)}
 setTimeout(type,RM?0:900)})();
 // tape
-(function(){const items=['EXANI-I','✎','EXANI-II','✎','Matemáticas','✎','Comprensión lectora','✎','Física y Química','✎','Regularización','✎','Inglés','✎','Simulacros','✎'];const t=items.map(x=>`<span class="${x=='✎'?'d':''}">${x}</span>`).join('');document.getElementById('tape').innerHTML=t+t})();
+(function(){const items=['EXANI-I','✎','Comprensión lectora','✎','Pensamiento matemático','✎','Pensamiento científico','✎','Redacción indirecta','✎','Física y Química','✎','Lectoescritura','✎','Lógica','✎','Inglés','✎','Simuladores','✎'];const t=items.map(x=>`<span class="${x=='✎'?'d':''}">${x}</span>`).join('');document.getElementById('tape').innerHTML=t+t})();
 // programs
 const P=[
- {t:'EXANI-I',s:'para entrar a la prepa',h:'Propedéutico EXANI-I',who:'Para alumnos de 3º de secundaria',li:['Repaso de todos los temas del examen de ingreso a bachillerato','Técnicas para contestar rápido y sin nervios','Simulacros con tiempo real y revisión de errores','Reporte de avance para los papás'],areas:[['Pensamiento matemático','aritmética, álgebra, geometría'],['Comprensión lectora','ideas principales, inferencias'],['Redacción','ortografía y gramática'],['Ciencias','biología, física y química básicas']]},
- {t:'EXANI-II',s:'para entrar a la universidad',h:'Propedéutico EXANI-II',who:'Para alumnos de prepa que van a la universidad',li:['Preparación para el examen de admisión a licenciatura','Repaso según la carrera y la universidad que elija','Simulacros cronometrados como el día del examen','Estrategias para las preguntas más difíciles'],areas:[['Pensamiento matemático','álgebra, funciones, probabilidad'],['Comprensión lectora','textos largos y análisis'],['Redacción indirecta','gramática y coherencia'],['Inglés','lectura y vocabulario']]},
- {t:'Regularización',s:'primaria, secundaria y prepa',h:'Asesorías de regularización',who:'Para alumnos que necesitan reforzar una materia',li:['Apoyo en la materia que se le está dificultando','Ayuda con tareas, proyectos y exámenes de la escuela','Preparación para extraordinarios','Explicaciones con paciencia, paso a paso'],areas:[['Matemáticas','de primaria a cálculo'],['Física','problemas y fórmulas'],['Química','de lo básico a estequiometría'],['Español','lectura, redacción y ortografía']]}
+ {t:'EXANI-I',s:'para entrar a la prepa',h:'Curso propedéutico EXANI-I',who:'Para alumnos de secundaria que van a la prepa',
+  intro:'Reforzamos lo aprendido en la secundaria para presentar con éxito el examen de admisión a la preparatoria que elija. El contenido se apega a los lineamientos del examen CENEVAL.',
+  li:['Maestros altamente capacitados en cada área','Grupos reducidos y clases presenciales','Más de 120 horas de clase','Material impreso GRATUITO, diseñado para entenderse fácil','Evaluaciones continuas y exámenes simuladores con retroalimentación','Dinámicas con psicólogos para manejar el estrés y trabajar bajo presión'],
+  right:[{sub:'Áreas transversales (habilidades básicas)',a:['Comprensión lectora','Redacción indirecta','Pensamiento matemático','Pensamiento científico']},{sub:'Áreas complementarias',a:['Curso básico de inglés','Taller “Manejo del estrés durante el examen”']}],
+  hor:[['Entre semana','Miércoles y viernes, 4:00 a 7:00 p.m.'],['Fines de semana','Sábados, 8:00 a.m. a 2:00 p.m.']],
+  ini:[['Grupo entre semana','Miércoles 18 de noviembre de 2026'],['Grupo de sábados','Sábado 21 de noviembre de 2026']],
+  cost:[['Pago en una sola exhibición','','$4,470',1],['Precio de preventa','Apartado de $500 + 5 mensualidades de $850 (dic – abr)','$4,750'],['Precio regular 2026','5 mensualidades de $1,050 (dic – abr)','$5,250']]},
+ {t:'Asesorías',s:'preescolar a preparatoria',h:'Asesorías de temas específicos',who:'Preescolar · Primaria · Secundaria · Preparatoria',
+  intro:'Clases presenciales que facilitan la interacción, permiten una atención directa y resolver dudas al momento, además de desarrollar habilidades sociales, sentido de pertenencia y motivación.',
+  li:['Maestros altamente capacitados','Grupos reducidos','Modalidad presencial','Aulas climatizadas','Instalaciones completamente nuevas'],
+  right:[{sub:'Niveles de atención',g:['Preescolar','Primaria','Secundaria','Preparatoria']},{sub:'Asignaturas',g:['Matemáticas','Física','Química','Español','Lógica','Inglés','Lectoescritura']}],
+  enf:[['Regularización','Apoyo intensivo para ponerse al corriente, subsanar rezagos o acreditar materias pendientes.','Clases específicas y precisas de los temas que el alumno necesita con urgencia para un examen cercano.'],
+       ['Reforzamiento','Para consolidar, repasar y fortalecer temas que ya se vieron pero todavía generan dudas.','Ayuda a afianzar temas clave, cerrar brechas de aprendizaje y ganar seguridad.'],
+       ['Acompañamiento escolar','Seguimiento cercano y apoyo continuo de un docente que guía el aprendizaje.','Da retroalimentación, resuelve dudas en el camino y fortalece la autonomía del alumno.']],
+  hor:[['Entre semana','Lunes a viernes, 4:00 a 7:00 p.m.'],['Fines de semana','Sábados, 8:00 a.m. a 2:00 p.m.']],horNota:'*Sujeto a disponibilidad',
+  cost:[['Precio regular 2026','por hora de asesoría','$100']]},
+ {t:'EXANI-II',s:'para entrar a la universidad',h:'Propedéutico EXANI-II',who:'Para alumnos de prepa que van a la universidad',
+  intro:'Preparación presencial para el examen de admisión a la universidad.',
+  li:['Maestros altamente capacitados','Grupos reducidos y clases presenciales','Exámenes simuladores con retroalimentación'],
+  right:[{sub:'Áreas del examen',a:['Pensamiento matemático','Comprensión lectora','Redacción indirecta','Inglés']}],
+  ask:'Pregúntenos por WhatsApp las próximas fechas, horarios y costos.'}
 ];
 const tabs=document.getElementById('tabs'),panel=document.getElementById('panel');let cur=0;
 function rp(){tabs.innerHTML=P.map((p,i)=>`<button class="${i==cur?'on':''}" data-i="${i}">${p.t}<small>${p.s}</small></button>`).join('');
  tabs.querySelectorAll('button').forEach(b=>b.onclick=()=>{cur=+b.dataset.i;rp()});const p=P[cur];
  panel.className='panel anim';void panel.offsetWidth;
- panel.innerHTML=`<div><h3>${p.h}</h3><span class="who">${p.who}</span><ul>${p.li.map(x=>`<li>${x}</li>`).join('')}</ul></div><div class="areas">${p.areas.map(a=>`<div><b>${a[0]}</b><small>${a[1]}</small></div>`).join('')}</div><div class="go"><span>Grupos pequeños · inscripciones abiertas</span><a class="btn alt" href="#informes" data-p="${cur}">Pedir informes de ${p.t} →</a></div>`;
+ const right=p.right.map(r=>`<p class="sub">${r.sub}</p>`+(r.a?`<div class="areas one">${r.a.map(x=>`<div><b>${x}</b></div>`).join('')}</div>`:`<div class="tagl">${r.g.map(x=>`<span>${x}</span>`).join('')}</div>`)).join('');
+ const enf=p.enf?`<div class="enf"><p class="sub">Nuestras asesorías tienen tres enfoques</p><div>${p.enf.map((e,i)=>`<article><em>${i+1}</em><h4>${e[0]}</h4><p>${e[1]}</p><p>${e[2]}</p></article>`).join('')}</div></div>`:'';
+ let info='';
+ if(p.hor)info+=`<div><h4>Horarios</h4>${p.hor.map(h=>`<div class="hrow"><small>${h[0]}</small><span>${h[1]}</span></div>`).join('')}${p.horNota?`<p class="nota">${p.horNota}</p>`:''}</div>`;
+ if(p.ini)info+=`<div><h4>Fechas de inicio</h4>${p.ini.map(h=>`<div class="hrow"><small>${h[0]}</small><span>${h[1]}</span></div>`).join('')}<p class="nota">Ciclo noviembre – mayo</p></div>`;
+ if(p.cost)info+=`<div><h4>Costos${p.cost.length>1?' y promociones':''}</h4>${p.cost.map(c=>`<div class="price${c[3]?' best':''}"><span>${c[0]}${c[1]?`<small>${c[1]}</small>`:''}</span><b>${c[2]}</b></div>`).join('')}</div>`;
+ if(p.ask)info+=`<div><h4>Fechas y costos</h4><p>${p.ask}</p></div>`;
+ panel.innerHTML=`<div><h3>${p.h}</h3><span class="who">${p.who}</span><p class="intro">${p.intro}</p><ul>${p.li.map(x=>`<li>${x}</li>`).join('')}</ul></div><div>${right}</div>${enf}<div class="info3">${info}</div><div class="go"><span>Grupos reducidos · modalidad presencial</span><a class="btn alt" href="#informes">Pedir informes de ${p.t} →</a></div>`;
  panel.querySelector('.go a').onclick=()=>setChip('prog',cur)}
 rp();
 // quiz
@@ -394,11 +530,11 @@ function rq(){if(qi>=Q.length){const msg=ok==3?'¡Excelente base! Con simulacros
  qc.querySelectorAll('.opts button').forEach(b=>b.onclick=()=>{if(qc.dataset.lock)return;qc.dataset.lock=1;const j=+b.dataset.j;if(j==q.a){ok++;b.classList.add('ok')}else{b.classList.add('no');qc.querySelector(`[data-j="${q.a}"]`).classList.add('ok')}document.getElementById('ex').textContent=q.e;setTimeout(()=>{delete qc.dataset.lock;qi++;rq()},1600)})}
 rq();
 // informes
-const st={quien:'Mamá / papá',prog:'EXANI-I (prepa)',nivel:'Secundaria',turno:'Tarde'};
+const st={quien:'Mamá / papá',prog:'Curso EXANI-I',nivel:'Secundaria',turno:'Entre semana (tarde)'};
 document.querySelectorAll('.chips').forEach(g=>g.querySelectorAll('button').forEach(b=>b.onclick=()=>{g.querySelectorAll('button').forEach(x=>x.classList.remove('on'));b.classList.add('on');st[g.dataset.k]=b.textContent;um()}));
 function setChip(k,i){const g=document.querySelector(`.chips[data-k="${k}"]`);g.querySelectorAll('button')[i].click()}
 const nom=document.getElementById('fNom');nom.oninput=um;
-function um(){const n=nom.value.trim();const t=`Hola, ${st.quien=='Alumno'?'soy alumno y':'soy mamá/papá y'} me interesa ${st.prog}.\n${n?'Alumno: '+n+'\n':''}Nivel: ${st.nivel}\nTurno: ${st.turno}\n¿Me podrían dar informes de horarios y precios?`;
+function um(){const n=nom.value.trim();const t=`Hola, ${st.quien=='Alumno'?'soy alumno y':'soy mamá/papá y'} me interesa ${st.prog}.\n${n?'Alumno: '+n+'\n':''}Nivel: ${st.nivel}\nTurno: ${st.turno}\n¿Me podrían dar informes?`;
  document.getElementById('msg').textContent=t;document.getElementById('send').href='https://wa.me/'+WA+'?text='+encodeURIComponent(t)}
 um();
 // nav + reveal + pencil
