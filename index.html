@@ -445,7 +445,7 @@ html,body{overflow-x:hidden}
       <label>Nombre del alumno</label>
       <input id="fNom" placeholder="Escriba aquí…" autocomplete="off">
       <label>Le interesa</label>
-      <div class="chips" data-k="prog"><button class="on">Curso EXANI-I</button><button>Asesorías</button><button>EXANI-II</button></div>
+      <div class="chips" data-k="prog"><button class="on">Curso EXANI-I</button><button>Asesorías</button></div>
       <label>Nivel actual</label>
       <div class="chips" data-k="nivel"><button>Preescolar</button><button>Primaria</button><button class="on">Secundaria</button><button>Preparatoria</button></div>
       <label>Turno preferido</label>
@@ -490,17 +490,12 @@ const P=[
  {t:'Asesorías',s:'preescolar a preparatoria',h:'Asesorías de temas específicos',who:'Preescolar · Primaria · Secundaria · Preparatoria',
   intro:'Clases presenciales que facilitan la interacción, permiten una atención directa y resolver dudas al momento, además de desarrollar habilidades sociales, sentido de pertenencia y motivación.',
   li:['Maestros altamente capacitados','Grupos reducidos','Modalidad presencial','Aulas climatizadas','Instalaciones completamente nuevas'],
-  right:[{sub:'Niveles de atención',g:['Preescolar','Primaria','Secundaria','Preparatoria']},{sub:'Asignaturas',g:['Matemáticas','Física','Química','Español','Lógica','Inglés','Lectoescritura']}],
+  right:[{sub:'Niveles de atención',g:['Preescolar','Primaria','Secundaria','Preparatoria']},{sub:'Asignaturas',g:['Matemáticas','Física','Química','Biología','Español','Lógica','Inglés','Lectoescritura']}],
   enf:[['Regularización','Apoyo intensivo para ponerse al corriente, subsanar rezagos o acreditar materias pendientes.','Clases específicas y precisas de los temas que el alumno necesita con urgencia para un examen cercano.'],
        ['Reforzamiento','Para consolidar, repasar y fortalecer temas que ya se vieron pero todavía generan dudas.','Ayuda a afianzar temas clave, cerrar brechas de aprendizaje y ganar seguridad.'],
        ['Acompañamiento escolar','Seguimiento cercano y apoyo continuo de un docente que guía el aprendizaje.','Da retroalimentación, resuelve dudas en el camino y fortalece la autonomía del alumno.']],
   hor:[['Entre semana','Lunes a viernes, 4:00 a 7:00 p.m.'],['Fines de semana','Sábados, 8:00 a.m. a 2:00 p.m.']],horNota:'*Sujeto a disponibilidad',
-  cost:[['Precio regular 2026','por hora de asesoría','$100']]},
- {t:'EXANI-II',s:'para entrar a la universidad',h:'Propedéutico EXANI-II',who:'Para alumnos de prepa que van a la universidad',
-  intro:'Preparación presencial para el examen de admisión a la universidad.',
-  li:['Maestros altamente capacitados','Grupos reducidos y clases presenciales','Exámenes simuladores con retroalimentación'],
-  right:[{sub:'Áreas del examen',a:['Pensamiento matemático','Comprensión lectora','Redacción indirecta','Inglés']}],
-  ask:'Pregúntenos por WhatsApp las próximas fechas, horarios y costos.'}
+  cost:[['Precio regular 2026','por hora de asesoría','$100']]}
 ];
 const tabs=document.getElementById('tabs'),panel=document.getElementById('panel');let cur=0;
 function rp(){tabs.innerHTML=P.map((p,i)=>`<button class="${i==cur?'on':''}" data-i="${i}">${p.t}<small>${p.s}</small></button>`).join('');
