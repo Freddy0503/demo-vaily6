@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://asesoresacademicos.mx/sitemap.xml
